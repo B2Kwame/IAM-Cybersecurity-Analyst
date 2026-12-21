@@ -1,0 +1,6 @@
+worker,status,role,enabled,permissions
+Maya,active,Developer,yes,chat|repo|reports
+Noah,active,Analyst,yes,chat
+Ava,active,Analyst,yes,chat|reports
+Sam,departed,Developer,no,repo
+Lee,departed,Analyst,yes,chat
