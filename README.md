@@ -109,17 +109,6 @@ I planned a pilot before regional deployment. Each application owner needs to sh
 
 [Review resources, costs and test cases](04-integration.md) · [Open the 16-slide plan](implementation-plan.pdf)
 
-## Access review lab
-
-**Try it in five minutes.** Open the [five fictional records](sample.csv) and predict which permissions need attention. After downloading the repository and opening its folder, run the following command with Python 3.
-
-```bash
-python review.py
-```
-
-<details>
-<summary><strong>Reveal the results and explain the decisions</strong></summary>
-
 | Worker | Finding | Next step |
 |---|---|---|
 | Maya | Extra reporting permission | Check for an approved exception, remove stale rights and retest. |
@@ -128,11 +117,7 @@ python review.py
 | Sam | Disabled account still has repository rights | Remove residual permissions and check active sessions. |
 | Lee | Departed worker still enabled with chat access | Escalate immediately, disable access and verify removal. |
 
-Four of five fictional records need attention. The script reports differences only. It cannot change accounts or inspect live sessions.
-
-</details>
-
-[Step-by-step lab](05-practice.md) · [Python source](review.py) · [Expected output](expected.txt)
+Four of five fictional records need attention. 
 
 ## Project deliverables
 
