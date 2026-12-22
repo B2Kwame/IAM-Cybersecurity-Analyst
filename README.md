@@ -144,4 +144,4 @@ Four of five fictional records need attention. The script reports differences on
 
 **Skills demonstrated** · Identity governance, access reviews, least privilege, role design, integration planning, testing and Python.
 
-The TCS simulation on Forage provided the fictional scenario. The [portfolio by leoul07](https://github.com/leoul07/tcs-cybersecurity-iam-developer) inspired the layout of this case study.
+The TCS simulation on Forage provided the fictional scenario.
