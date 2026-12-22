@@ -2,7 +2,7 @@
 
 **Kwame Boakye** · IAM Developer role · Tata Consultancy Services (TCS) Cybersecurity Analyst Job Simulation on Forage · 21 December 2026
 
-[Readiness assessment](readiness-assessment.pdf) · [Solution design](solution-design.pdf) · [Implementation plan](implementation-plan.pdf) · [Try the Python lab](05-practice.md)
+[Readiness assessment](readiness-assessment.pdf) · [Solution design](solution-design.pdf) · [Implementation plan](implementation-plan.pdf) 
 
 > **Maya moved from Finance to Engineering. She can open her new code repository, but she can still read financial reports. Is her transfer complete?**
 
